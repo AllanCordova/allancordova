@@ -1,7 +1,7 @@
 <h1 align="left">Olá, eu sou o Allan Cordova</h1>
 
 <p align="left">
-  Desenvolvedor Web Júnior · Guarapuava, PR · remoto
+  Desenvolvedor Web · Guarapuava, PR · remoto
 </p>
 
 <p align="left">
@@ -11,6 +11,7 @@
 
 <p align="left">
   Atualmente sou Desenvolvedor Full Stack na Marcos Roberto Dias, em sistemas do setor jurídico com Laravel.
+  Curso Tecnologia em Sistemas para Internet na UTFPR, com formatura prevista para julho de 2027.
 </p>
 
 ---
@@ -70,6 +71,28 @@
       </p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/AllanCordova/zenith-tracker">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=AllanCordova&repo=zenith-tracker&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="Zenith Tracker" />
+      </a>
+      <p>
+        Acompanhamento nutricional para treinos híbridos, com plano do treinador, assinatura e pagamento.
+      </p>
+      <p>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="22" alt="TypeScript" title="TypeScript" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="22" alt="NestJS" title="NestJS" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="22" alt="Next.js" title="Next.js" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" height="22" alt="Prisma" title="Prisma" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="22" alt="PostgreSQL" title="PostgreSQL" />
+      </p>
+      <p>
+        <a href="https://github.com/AllanCordova/zenith-tracker">Repositório</a>
+        ·
+        <a href="https://zenith-tracker.onrender.com">Demo</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/AllanCordova/scelta">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=AllanCordova&repo=scelta&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="Scelta" />
       </a>
@@ -87,8 +110,6 @@
         <a href="https://github.com/AllanCordova/scelta">Repositório</a>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AllanCordova/uplive">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=AllanCordova&repo=uplive&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="upLive" />
@@ -107,24 +128,6 @@
         <a href="https://github.com/AllanCordova/uplive">Repositório</a>
         ·
         <a href="https://uplive.shingeki.com.br">Demo</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AllanCordova/abide">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=AllanCordova&repo=abide&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="Abide" />
-      </a>
-      <p>
-        App de devocionais com inscrição, progresso de leitura e criação de conteúdo.
-      </p>
-      <p>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="22" alt="TypeScript" title="TypeScript" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="22" alt="Next.js" title="Next.js" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="22" alt="React" title="React" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="22" alt="PostgreSQL" title="PostgreSQL" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="22" alt="Tailwind CSS" title="Tailwind CSS" />
-      </p>
-      <p>
-        <a href="https://github.com/AllanCordova/abide">Repositório</a>
       </p>
     </td>
   </tr>
